@@ -1,0 +1,6 @@
+{
+  "name": "Rift Hunter: The Cursed Realms",
+  "description": "A landscape-oriented 2D dark-fantasy action RPG roguelite with seeded procedural dungeons, dual touch controls, cursed relics, boss battles, achievements, and persistent progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
